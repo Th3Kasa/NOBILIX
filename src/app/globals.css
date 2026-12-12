@@ -1500,7 +1500,7 @@
 }
 
 /* ════════════════════════════════════════════════════════════════════════
-   CONSOLE redesign — "control station" pass (docs/art-direction.md §6)
+   CONSOLE redesign — "control station" pass (_shared/brand/art-direction.md §6)
    Asymmetric 12-col grid, glass widget panels over an animated grid-mesh,
    neon hairlines, SVG status pulses, Geist Mono telemetry type, max 5
    colors, calm-by-default with neon reserved for live/alert states.

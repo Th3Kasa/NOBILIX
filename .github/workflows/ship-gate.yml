@@ -1,6 +1,6 @@
 # Ship Gate — the pre-preview QA gate, runnable from the Alfred command center
 # (workflow_dispatch) or manually from the Actions tab. Mirrors the checklist in
-# Projects/skills/ship-gate-preview.md: build green + tests + lint. The visual
+# Projects/skills/routines/ship-gate-preview.md: build green + tests + lint. The visual
 # pass (mobile screenshots, placeholder sweep) stays with Claude via /ship-gate.
 #
 # If the build needs secrets (e.g. Firebase), add them under Settings → Secrets

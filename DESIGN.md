@@ -3,7 +3,7 @@ name: Nobilix / TrapMan
 description: Retro-arcade soul, premium execution. Dark ink substrate carrying neon as light, not fill. Three coordinated systems — editorial studio, neon arcade, graphite control station — sharing standards, never decoration.
 
 # Values mirror src/app/globals.css, src/app/(public)/trapman/trapman.css, and
-# docs/art-direction.md verbatim. Those files are the source of truth; this
+# _shared/brand/art-direction.md verbatim. Those files are the source of truth; this
 # frontmatter is the portable export. If a token changes there, update both.
 colors:
   # Ink substrate (all surfaces)
@@ -30,7 +30,7 @@ colors:
 
 # Design
 
-Source of truth: `docs/art-direction.md` (canonical direction), `src/app/globals.css`
+Source of truth: `_shared/brand/art-direction.md` (canonical direction), `src/app/globals.css`
 (studio + console tokens), `src/app/(public)/trapman/trapman.css` (TrapMan tokens).
 Strategy and register live in `PRODUCT.md`.
 

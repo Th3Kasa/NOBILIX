@@ -41,7 +41,7 @@ energy. The console is a calm control station. The quiet company frames the loud
 - The generic AI-SaaS template: Inter-everywhere, purple-to-blue gradient heroes, cards nested
   in cards, icon-tile stacks, hero-metric rows, cream defaults.
 - Fake anything: invented gameplay stats, placeholder products, mock testimonials, dead CTAs.
-  Where data is absent the UI says so honestly (see `docs/superpowers/specs/2026-06-24-full-site-console-redesign-design.md`).
+  Where data is absent the UI says so honestly (see `records/2026-06-24-full-site-console-redesign/spec.md`).
 - Autoplay audio; motion that ignores `prefers-reduced-motion`; spectacle that costs legibility.
 
 ## Design Principles
