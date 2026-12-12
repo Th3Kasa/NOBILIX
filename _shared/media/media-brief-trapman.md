@@ -1,6 +1,6 @@
 # Media Brief — TrapMan Redesign
 
-> Companion to `docs/art-direction.md`. Describes every media slot in the redesigned
+> Companion to `_shared/brand/art-direction.md`. Describes every media slot in the redesigned
 > TrapMan surface: `src/app/(public)/trapman/**` (marketing, account/login, legal),
 > `src/app/(player)/trapman/account/**`, and `src/components/trapman/**`.
 > Existing generated-asset paths under `/assets/generated/trapman/…` continue to be

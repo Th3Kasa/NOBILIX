@@ -527,7 +527,7 @@ Record agents used, outcome, review rounds, lessons, reusable patterns, and orch
 
 - [ ] **Step 6: Request final whole-branch review**
 
-Review the full branch against `docs/superpowers/specs/2026-06-24-full-site-console-redesign-design.md`. Fix all Critical and Important findings and re-run the covering tests.
+Review the full branch against `records/2026-06-24-full-site-console-redesign/spec.md`. Fix all Critical and Important findings and re-run the covering tests.
 
 - [ ] **Step 7: Push**
 

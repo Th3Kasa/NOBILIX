@@ -1,6 +1,6 @@
 # Media Brief — NOBILIX Studio Redesign
 
-> Companion to `docs/art-direction.md`. Describes every media slot in the redesigned
+> Companion to `_shared/brand/art-direction.md`. Describes every media slot in the redesigned
 > NOBILIX studio surface (`src/app/(public)/page.tsx`, `legal/**`, `src/components/public/**`).
 > Existing asset paths continue to be referenced; this brief describes how each should be
 > regenerated to fit the new dark "arcade-luxury" direction. No new slots were added; no
